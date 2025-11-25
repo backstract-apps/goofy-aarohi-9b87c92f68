@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: goofy-aarohi-9b87c92f68-srv
+spec:
+  selector:
+    app: goofy-aarohi-9b87c92f68
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
